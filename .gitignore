@@ -1,11 +1,11 @@
 # Unity Folders
-/SurviveEst/[Ll]ibrary/
-/SurviveEst/[Tt]emp/
-/SurviveEst/[Oo]bj/
-/SurviveEst/[Bb]uild/
-/SurviveEst/[Bb]uilds/
-/SurviveEst/[Ll]ogs/
-/SurviveEst/[Uu]serSettings/
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]serSettings/
 
 # Uncomment this line if you wish to ignore the application data files
 # [Dd]ata/
